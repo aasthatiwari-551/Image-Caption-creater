@@ -11,7 +11,7 @@ The image captioning model is implemented using the PyTorch framework and levera
 Used streamlit python library for creating interactive web applications.
 
 ## Demo
-Caption can be generate for any image at [link](https://huggingface.co/spaces/luv-bansal/demo-app)
+Caption can be generate for any image at [link](https://image-caption-creater-77fhpfsmhpbys3n4fmnece.streamlit.app/)
 
 
 ## Example Images with Generated Captions
@@ -51,8 +51,5 @@ pip install -r requirements.txt
 ## Acknowledgments
 We would like to express our gratitude to the researchers and developers who have contributed to the development and implementation of the BLIP image captioning model. Their dedication and hard work are greatly appreciated.
 
-## Contact
-If you have any questions, issues, or feedback regarding the image captioning model, please feel free to contact us at [bansal22luvi@gmail.com](mailto:bansal22luvi@gmail.com).
 
-We hope you find the BLIP image captioning model useful and enjoy experimenting with it!
 
