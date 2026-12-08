@@ -1,5 +1,4 @@
-torch
-transformers
+streamlit 
+torch==2.5.1
+transformers==4.46.3
 Pillow
-openai 
-python-dotenv
