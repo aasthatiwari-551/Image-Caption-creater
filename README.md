@@ -11,7 +11,7 @@ The image captioning model is implemented using the PyTorch framework and levera
 Used streamlit python library for creating interactive web applications.
 
 ## Demo
-Caption can be generate for any image at [link](https://image-caption-creater-77fhpfsmhpbys3n4fmnece.streamlit.app/)
+Caption can be generate for any image at [link](https://image-caption-creater-oz79ncqf4fvrmgkdjswyjv.streamlit.app/)
 
 
 ## Example Images with Generated Captions
