@@ -23,5 +23,5 @@ if uploaded_file is not None:
     inputs = processor(image, text, return_tensors="pt")
     out = model.generate(**inputs)
 
-    st.write("Generated Caption:")  
+    st.write("ONE LINE DESCRIPTION:")  
     st.write(processor.decode(out[0], skip_special_tokens=True))
