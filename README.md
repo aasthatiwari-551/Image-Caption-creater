@@ -1,5 +1,5 @@
 
-# Image Captioning Model - BLIP
+# Image One-line Description Model - BLIP
 
 ## Introduction
  Image Captioning Model - BLIP (Bootstrapping Language-Image Pre-training). This model is designed for unified vision-language understanding and generation tasks. It is trained on the COCO (Common Objects in Context) dataset using a base architecture with a ViT (Vision Transformer) large backbone.
